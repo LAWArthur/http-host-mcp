@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__http-host-mcp__host_html",
+      "Bash(npx tsc *)",
+      "Bash(npm install *)",
+      "Bash(curl *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(timeout 8 npx tsx E:/Projects/http-host-mcp/src/index.ts)"
+    ]
+  }
+}
